@@ -1,6 +1,6 @@
 reportlab==5.1.0
 requests==2.34.2
-packaging==26.3
+packaging==26.4
 defusedxml==0.7.1
 customtkinter==6.0.0
 pillow==13.0.0
