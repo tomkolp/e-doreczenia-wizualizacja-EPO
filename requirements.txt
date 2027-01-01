@@ -1,4 +1,4 @@
-reportlab==5.1.2
+reportlab==5.2.0
 requests==2.34.2
 packaging==26.4
 defusedxml==0.7.1
